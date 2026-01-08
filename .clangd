@@ -1,0 +1,8 @@
+CompileFlags:
+  CompilationDatabase: .
+  Add:
+    - --target=riscv32-esp-elf
+    - -D__riscv
+  Remove:
+    - -fstrict-volatile-bitfields
+    - -fno-tree-switch-conversion

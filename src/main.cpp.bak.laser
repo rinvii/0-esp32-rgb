@@ -1,0 +1,17 @@
+#include <Arduino.h>
+
+const int LASER_SIGNAL_PIN = 5;
+
+void setup() {
+  Serial.begin(921600);
+
+  pinMode(LASER_SIGNAL_PIN, OUTPUT);
+  digitalWrite(LASER_SIGNAL_PIN, HIGH);
+
+  Serial.println("....LASER MODULE INITIALIZED");
+}
+
+void loop() {
+  // sleep for hour
+  delay(3600000);
+}
